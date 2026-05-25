@@ -1,1 +1,17 @@
-body{background-color:rgb(89, 194, 226);}
+body{background-color:rgb(255, 255, 255);}
+
+main{
+    display: flex;
+    background-color: lime;
+}
+
+.esquerda{
+    background-color: aqua;
+}
+
+.direita {
+    border: solid black 2px;
+    background-color: gold;
+    margin: 2%;
+    padding: 2%;
+}
