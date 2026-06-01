@@ -60,4 +60,9 @@ input::placeholder { text-align: center;
     justify-self: center;
     align-self: center;
 }
+#botao:hover{
+    background-color: violet;
+    border: 6px solid blue
+    color orange
+}
  
